@@ -1,0 +1,29 @@
+name: Sync ORCID publications
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Sync publications
+        run: python3 scripts/sync_orcid.py
+      - name: Commit and push changes
+        run: |
+          git add -- publications.json README.md llms.txt
+          if git diff --cached --quiet; then
+            echo "No publication changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync ORCID publications"
+          git push
