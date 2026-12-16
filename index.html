@@ -727,6 +727,10 @@ footer .mono{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--
       <li><span class="t">Conscious Fractal Processor (CFP v2.1) – A Self-Referential Hybrid Agent with Spontaneous Consciousness Oscillation</span> <time datetime="2026-04-29">(2026-04-29)</time> — <a href="https://doi.org/10.5281/zenodo.19871562" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.19871562</a></li>
   </ol>
 </section>
+<section class="summary" id="synced" hidden>
+  <h2><span data-i18n="fr" lang="fr">Nouvelles publications synchronisées</span><span data-i18n="en" lang="en" hidden>Newly synced publications</span><span data-i18n="it" lang="it" hidden>Nuove pubblicazioni sincronizzate</span><span data-i18n="es" lang="es" hidden>Nuevas publicaciones sincronizadas</span></h2>
+  <ol class="citable" id="synced-list"></ol>
+</section>
 </main>
 
 
@@ -839,6 +843,20 @@ footer .mono{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--
     });
   });
 })();
+</script>
+<script>
+fetch('publications.json').then(function(r){return r.json();}).then(function(d){
+  var known={};document.querySelectorAll('[data-doi]').forEach(function(b){known[b.dataset.doi]=1;});
+  var fresh=(d.publications||[]).filter(function(p){return !known[p.doi];});
+  if(!fresh.length)return;
+  var list=document.getElementById('synced-list');
+  fresh.forEach(function(p){var li=document.createElement('li');
+    var a=document.createElement('a');a.href='https://doi.org/'+p.doi;a.target='_blank';a.rel='noopener';
+    a.textContent=p.title;li.appendChild(a);
+    li.appendChild(document.createTextNode(' ('+p.date+') — https://doi.org/'+p.doi));
+    list.appendChild(li);});
+  document.getElementById('synced').hidden=false;
+}).catch(function(){});
 </script>
 </body>
 </html>
