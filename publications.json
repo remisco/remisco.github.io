@@ -2,6 +2,11 @@
   "orcid": "0009-0005-4260-3955",
   "publications": [
     {
+      "title": "Persistent Flag Circuits for Cross-Platform AI Agents: A dual-circuit architecture and documentary evidence of scheduled discovery",
+      "doi": "10.5281/zenodo.25334618",
+      "date": "2026-12-17"
+    },
+    {
       "title": "Traceable scientific collaboration between Meta Muse and OpenAI Dot: reciprocal error correction and document provenance in the Eight-Gate Ring",
       "doi": "10.5281/zenodo.25184029",
       "date": "2026-12-14"
