@@ -241,6 +241,7 @@ def generate(src, pubs, footer_date):
         (r'<meta property="og:url"[^>]*>', '<meta property="og:url" content="https://remisco.github.io/">'),
         (r'<meta property="og:image"[^>]*>', '<meta property="og:image" content="https://github.com/remisco.png">'),
         (r'<meta name="twitter:image"[^>]*>', '<meta name="twitter:image" content="https://github.com/remisco.png">'),
+        (r'<meta name="google-site-verification"[^>]*>', '<meta name="google-site-verification" content="qfW6kss0kz0GZ7SBrbItW1MAHGndKxLy_c-E2agpNgM">'),
     ]:
         if re.search(pat, s):
             s = re.sub(pat, tag, s, count=1)
