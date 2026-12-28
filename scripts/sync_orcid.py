@@ -81,7 +81,7 @@ if os.environ.get("GITHUB_ACTIONS") == "true":
         return subprocess.run(["git", "-C", str(ROOT), *args],
                               check=True, capture_output=True, text=True)
     git("add", "--", "publications.json", "README.md", "llms.txt",
-        "index.html", "sitemap.xml")
+        "index.html", "sitemap.xml", "blog")
     if subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"]).returncode:
         git("config", "user.name", "github-actions[bot]")
         git("config", "user.email",

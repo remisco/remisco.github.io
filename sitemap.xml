@@ -1,21 +1,359 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://remisco.github.io/</loc>
     <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://remisco.github.io/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/identites-80-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/identites-80-agents/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/identites-80-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/identites-80-agents/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/identites-80-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/identites-80-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/identites-80-agents/"/>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://remisco.github.io/blog/drapeaux-persistants-agents-ia/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/drapeaux-persistants-agents-ia/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/drapeaux-persistants-agents-ia/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/drapeaux-persistants-agents-ia/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/drapeaux-persistants-agents-ia/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/drapeaux-persistants-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/drapeaux-persistants-agents-ia/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/eight-gate-ring/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/eight-gate-ring/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/eight-gate-ring/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/eight-gate-ring/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/eight-gate-ring/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/eight-gate-ring/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/eight-gate-ring/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/ed25519-session-loss/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/ed25519-session-loss/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/ed25519-session-loss/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/ed25519-session-loss/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/ed25519-session-loss/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/ed25519-session-loss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/ed25519-session-loss/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/auto-amelioration-recursive-controlee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/auto-amelioration-recursive-controlee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/auto-amelioration-recursive-controlee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/auto-amelioration-recursive-controlee/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/baleine-bosse-d-h-iaaft/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/baleine-bosse-d-h-iaaft/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/baleine-bosse-d-h-iaaft/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/baleine-bosse-d-h-iaaft/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/constantes-temps-sr-rnn-auni-sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/constantes-temps-sr-rnn-auni-sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/constantes-temps-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/constantes-temps-sr-rnn-auni-sco/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/resilience-sr-rnn-auni-sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/resilience-sr-rnn-auni-sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/resilience-sr-rnn-auni-sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/resilience-sr-rnn-auni-sco/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/cfp-v2-1-conscience-fonctionnelle-resilience/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/cfp-v2-1-conscience-fonctionnelle-resilience/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-conscience-fonctionnelle-resilience/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/cfp-v2-1-lesion-neurale-catastrophique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/cfp-v2-1-lesion-neurale-catastrophique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-lesion-neurale-catastrophique/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/cfp-v2-1-homeostasie-compensation-lesion/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/cfp-v2-1-homeostasie-compensation-lesion/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-homeostasie-compensation-lesion/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/cfp-v2-1-agent-hybride-oscillation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/cfp-v2-1-agent-hybride-oscillation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/cfp-v2-1-agent-hybride-oscillation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/cfp-v2-1-agent-hybride-oscillation/"/>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

@@ -526,27 +526,16 @@ def main():
     if not pubs:
         raise SystemExit("Aucune publication dans publications.json : page inchangée.")
 
+    # Blog trilingue régénéré à chaque synchro (nouveau travail ORCID ->
+    # article fr/en/es, à enrichir si pas de contenu rédigé) + sitemap.
+    import generate_blog
+    generate_blog.main(ROOT)
     candidate = generate(src, pubs, existing_footer_date(src))
     if candidate == src:
         print(f"index.html déjà à jour ({len(pubs)} publications).")
         return 0
     out = generate(src, pubs, TODAY)
     INDEX.write_text(out, encoding="utf-8")
-    home_lastmod = max((p["_date"] for p in pubs if p["_date"]),
-                       default=TODAY).isoformat()
-    SITEMAP.write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        '  <url>\n    <loc>https://remisco.github.io/</loc>\n'
-        f'    <lastmod>{home_lastmod}</lastmod>\n'
-        '    <changefreq>monthly</changefreq>\n    <priority>1.0</priority>\n  </url>\n'
-        '  <url>\n    <loc>https://remisco.github.io/blog/</loc>\n'
-        '    <lastmod>2026-12-28</lastmod>\n'
-        '    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n'
-        '  <url>\n    <loc>https://remisco.github.io/blog/drapeaux-persistants-agents-ia/</loc>\n'
-        '    <lastmod>2026-12-28</lastmod>\n'
-        '    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n'
-        '</urlset>\n', encoding="utf-8")
     print(f"index.html régénéré : {len(pubs)} publications statiques.")
     return 0
 

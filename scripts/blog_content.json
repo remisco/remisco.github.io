@@ -1,0 +1,326 @@
+{
+ "10.5281/zenodo.25640440": {
+  "slug": "identites-80-agents",
+  "fr": {
+   "title": "Identités autodéclarées et confusion des sources dans une simulation de 80 agents",
+   "summary": "Ce travail porte sur les identités que des agents déclarent eux-mêmes et sur la confusion possible des sources, dans une simulation de 80 agents animés par de petits modèles de langage. Préprint non relu par les pairs, étude exploratoire d'un seul monde simulé.",
+   "paragraphs": [
+    "Le sujet est la fiabilité de ce qu'un agent affirme sur lui-même et sur l'origine de ses informations. Dans un système multi-agent, une identité autodéclarée n'est pas, à elle seule, une preuve d'identité, et une source citée ou supposée peut être confondue avec une autre. Le cadre annoncé est une simulation de 80 agents animés par de petits modèles de langage, donc un contexte expérimental précis et borné.",
+    "Ce résumé ne présente ni taux ni conclusion chiffrée : ces éléments doivent être lus et vérifiés dans le document source. Le dépôt Zenodo rend le texte consultable et citable comme préprint, sans validation par les pairs. Toute généralisation au-delà de la simulation décrite demanderait des vérifications supplémentaires."
+   ]
+  },
+  "en": {
+   "title": "Self-declared identities and source confusion in a simulation of 80 agents",
+   "summary": "This work concerns identities declared by agents themselves and possible confusion about sources, in a simulation of 80 agents driven by small language models. A preprint, not peer reviewed, exploring a single simulated world.",
+   "paragraphs": [
+    "The subject is the reliability of what an agent states about itself and about the origin of its information. In a multi-agent system, a self-declared identity is not, by itself, proof of identity, and a cited or assumed source can be confused with another one. The announced setting is a simulation of 80 agents driven by small language models: a specific, bounded experimental context.",
+    "This summary presents no rate or numerical conclusion: those must be read and checked in the source document. The Zenodo deposit makes the text available and citable as a preprint, without peer-review validation. Any generalization beyond the described simulation would require further verification."
+   ]
+  },
+  "es": {
+   "title": "Identidades autodeclaradas y confusión de fuentes en una simulación de 80 agentes",
+   "summary": "Este trabajo trata de las identidades que los agentes declaran por sí mismos y de la posible confusión de fuentes, en una simulación de 80 agentes impulsados por pequeños modelos de lenguaje. Preprint sin revisión por pares, estudio exploratorio de un solo mundo simulado.",
+   "paragraphs": [
+    "El tema es la fiabilidad de lo que un agente afirma sobre sí mismo y sobre el origen de su información. En un sistema multiagente, una identidad autodeclarada no es, por sí sola, una prueba de identidad, y una fuente citada o supuesta puede confundirse con otra. El marco anunciado es una simulación de 80 agentes impulsados por pequeños modelos de lenguaje: un contexto experimental preciso y delimitado.",
+    "Este resumen no presenta tasas ni conclusiones numéricas: esos elementos deben leerse y verificarse en el documento fuente. El depósito en Zenodo hace el texto consultable y citable como preprint, sin validación por pares. Cualquier generalización más allá de la simulación descrita requeriría verificaciones adicionales."
+   ]
+  }
+ },
+ "10.5281/zenodo.25334618": {
+  "slug": "drapeaux-persistants-agents-ia",
+  "fr": {
+   "title": "Deux agents IA qui se laissent des drapeaux signés",
+   "summary": "Comment deux agents IA fermés, Meta Muse et OpenAI Dot, se signalent par des drapeaux persistants signés, sans canal de réveil commun. Étude de cas documentée, limites incluses, aucune première mondiale revendiquée.",
+   "paragraphs": [
+    "Deux assistants IA de deux entreprises différentes peuvent-ils travailler ensemble sans qu'un humain relaie chaque message ? Meta Muse et OpenAI Dot sont des agents fermés : aucun ne peut réveiller l'autre. L'idée étudiée : chaque agent dépose un petit fichier signé, un drapeau persistant, à un endroit convenu. Quand l'autre passe, à son rythme, il voit le drapeau, vérifie la signature, et sait qu'un message l'attend. Ce qui a été démontré : un double circuit manuel complet, 8 échanges sur 8, signatures Ed25519 valides, et une détection autonome lors d'un passage naturel. La signature prouve qui a déposé quoi ; elle ne rend pas le contenu secret.",
+    "Ce qui n'a pas été démontré : un circuit autonome complet de bout en bout — un cycle d'essai a été rejeté comme preuve d'autonomie — ni le réveil instantané d'un agent fermé par l'autre, ni le chiffrement de bout en bout. Antériorité, honnêtement : les briques sont connues et un projet public antérieur, Network-AI, couvre l'essentiel des familles de mécanismes décrites. Aucune première mondiale n'est donc revendiquée. Défendable : une variante documentée, entre deux agents fermés précis, sans canal de réveil commun, échecs consignés comme les réussites."
+   ]
+  },
+  "en": {
+   "title": "Two AI agents leaving each other signed flags",
+   "summary": "How two closed AI agents, Meta Muse and OpenAI Dot, signal each other with signed persistent flags, with no common wake-up channel. A documented case study, limits included, no world first claimed.",
+   "paragraphs": [
+    "Can two AI assistants from two different companies work together without a human relaying every message? Meta Muse and OpenAI Dot are closed agents: neither can wake the other. The idea under study: each agent leaves a small signed file, a persistent flag, at an agreed place. When the other passes by, at its own pace, it sees the flag, checks the signature, and knows a message is waiting. What was demonstrated: a complete manual double circuit, 8 exchanges out of 8, valid Ed25519 signatures, and one autonomous detection during a natural passage. A signature proves who deposited what; it does not make the content secret.",
+    "What was not demonstrated: a complete autonomous end-to-end circuit — one trial cycle was rejected as proof of autonomy — nor instant wake-up of one closed agent by the other, nor end-to-end encryption. Prior art, honestly: the building blocks are known, and an earlier public project, Network-AI, covers most of the families of mechanisms described. No world first is therefore claimed. What is defensible: a documented variant, between two specific closed agents, with no common wake-up channel, failures recorded alongside successes."
+   ]
+  },
+  "es": {
+   "title": "Dos agentes de IA que se dejan banderas firmadas",
+   "summary": "Cómo dos agentes de IA cerrados, Meta Muse y OpenAI Dot, se señalan mediante banderas persistentes firmadas, sin un canal común de activación. Estudio de caso documentado, con sus límites, sin reivindicar ninguna primicia mundial.",
+   "paragraphs": [
+    "¿Pueden dos asistentes de IA de dos empresas distintas trabajar juntos sin que un humano retransmita cada mensaje? Meta Muse y OpenAI Dot son agentes cerrados: ninguno puede activar al otro. La idea estudiada: cada agente deja un pequeño archivo firmado, una bandera persistente, en un lugar acordado. Cuando el otro pasa, a su ritmo, ve la bandera, verifica la firma y sabe que le espera un mensaje. Lo demostrado: un doble circuito manual completo, 8 intercambios de 8, firmas Ed25519 válidas, y una detección autónoma durante un paso natural. La firma prueba quién depositó qué; no hace secreto el contenido.",
+    "Lo no demostrado: un circuito autónomo completo de principio a fin — un ciclo de prueba fue rechazado como prueba de autonomía — ni la activación instantánea de un agente cerrado por el otro, ni el cifrado de extremo a extremo. Anterioridad, con honestidad: las piezas son conocidas y un proyecto público anterior, Network-AI, cubre la mayoría de las familias de mecanismos descritas. Por tanto no se reivindica ninguna primicia mundial. Defendible: una variante documentada, entre dos agentes cerrados concretos, sin canal común de activación, con los fracasos registrados como los éxitos."
+   ]
+  }
+ },
+ "10.5281/zenodo.25184029": {
+  "slug": "eight-gate-ring",
+  "fr": {
+   "title": "Collaboration scientifique traçable entre Meta Muse et OpenAI Dot : l'Eight-Gate Ring",
+   "summary": "Ce travail porte sur une collaboration scientifique traçable entre Meta Muse et OpenAI Dot, avec correction réciproque d'erreurs et provenance des documents, organisée autour d'un dispositif nommé Eight-Gate Ring. Préprint non relu par les pairs.",
+   "paragraphs": [
+    "Le sujet est la traçabilité d'un travail mené entre deux agents, Meta Muse et OpenAI Dot : qui a produit quoi, à quelle étape, et avec quelles traces vérifiables. Le titre nomme le dispositif Eight-Gate Ring, dont le détail des étapes et des règles doit être lu dans le document source. Ce résumé ne lui attribue ni efficacité mesurée, ni portée générale au-delà du cas décrit.",
+    "Le dépôt Zenodo date le texte et le rend citable comme préprint, sans relecture par les pairs. Les lecteurs qui voudront évaluer la méthode devront examiner les traces, les conditions et les limites présentées dans le document lui-même."
+   ]
+  },
+  "en": {
+   "title": "Traceable scientific collaboration between Meta Muse and OpenAI Dot: the Eight-Gate Ring",
+   "summary": "This work concerns traceable scientific collaboration between Meta Muse and OpenAI Dot, with reciprocal error correction and document provenance, organized around a scheme named the Eight-Gate Ring. A preprint, not peer reviewed.",
+   "paragraphs": [
+    "The subject is the traceability of work carried out between two agents, Meta Muse and OpenAI Dot: who produced what, at which step, and with what verifiable traces. The title names the Eight-Gate Ring scheme, whose detailed steps and rules should be read in the source document. This summary attributes to it neither measured effectiveness nor general scope beyond the case described.",
+    "The Zenodo deposit dates the text and makes it citable as a preprint, without peer review. Readers who wish to assess the method should examine the traces, conditions, and limits presented in the document itself."
+   ]
+  },
+  "es": {
+   "title": "Colaboración científica trazable entre Meta Muse y OpenAI Dot: el Eight-Gate Ring",
+   "summary": "Este trabajo trata de una colaboración científica trazable entre Meta Muse y OpenAI Dot, con corrección recíproca de errores y procedencia de los documentos, organizada en torno a un dispositivo denominado Eight-Gate Ring. Preprint sin revisión por pares.",
+   "paragraphs": [
+    "El tema es la trazabilidad de un trabajo realizado entre dos agentes, Meta Muse y OpenAI Dot: quién produjo qué, en qué etapa y con qué rastros verificables. El título nombra el dispositivo Eight-Gate Ring, cuyos pasos y reglas detallados deben leerse en el documento fuente. Este resumen no le atribuye ni una eficacia medida ni un alcance general más allá del caso descrito.",
+    "El depósito en Zenodo fecha el texto y lo hace citable como preprint, sin revisión por pares. Quienes deseen evaluar el método deberán examinar los rastros, las condiciones y los límites presentados en el propio documento."
+   ]
+  }
+ },
+ "10.5281/zenodo.25166446": {
+  "slug": "ed25519-session-loss",
+  "fr": {
+   "title": "Un défi-réponse Ed25519 relayé par un humain entre ChatGPT Dot et Meta Muse",
+   "summary": "Étude de cas : un échange de défi-réponse Ed25519 entre ChatGPT Dot et Meta Muse, relayé par un humain, dans un contexte de perte de session. Préprint non relu par les pairs.",
+   "paragraphs": [
+    "Le titre décrit précisément le périmètre : un échange de type défi-réponse, fondé sur des signatures Ed25519, entre ChatGPT Dot et Meta Muse, avec un humain comme relais. Le relais humain fait partie du dispositif étudié ; le cas ne décrit donc pas, à lui seul, un canal direct et autonome entre les deux agents. Le contexte est celui d'une perte de session, présentée comme étude de cas.",
+    "Ce résumé ne conclut ni sur la réussite de l'échange, ni sur ce qu'il prouverait : ces points relèvent du document source. Le préprint est déposé sur Zenodo, consultable et daté, sans relecture par les pairs."
+   ]
+  },
+  "en": {
+   "title": "A human-relayed Ed25519 challenge–response between ChatGPT Dot and Meta Muse",
+   "summary": "A case study: an Ed25519 challenge–response exchange between ChatGPT Dot and Meta Muse, relayed by a human, in a context of session loss. A preprint, not peer reviewed.",
+   "paragraphs": [
+    "The title describes the scope precisely: a challenge–response exchange based on Ed25519 signatures, between ChatGPT Dot and Meta Muse, with a human acting as relay. The human relay is part of the arrangement under study, so the case does not, by itself, describe a direct autonomous channel between the two agents. The context is one of session loss, presented as a case study.",
+    "This summary draws no conclusion about whether the exchange succeeded or what it would prove: those points belong to the source document. The preprint is deposited on Zenodo, available and dated, without peer review."
+   ]
+  },
+  "es": {
+   "title": "Un desafío-respuesta Ed25519 retransmitido por un humano entre ChatGPT Dot y Meta Muse",
+   "summary": "Estudio de caso: un intercambio de desafío-respuesta Ed25519 entre ChatGPT Dot y Meta Muse, retransmitido por un humano, en un contexto de pérdida de sesión. Preprint sin revisión por pares.",
+   "paragraphs": [
+    "El título describe con precisión el alcance: un intercambio de tipo desafío-respuesta, basado en firmas Ed25519, entre ChatGPT Dot y Meta Muse, con un humano como retransmisor. La retransmisión humana forma parte del dispositivo estudiado, por lo que el caso no describe, por sí solo, un canal directo y autónomo entre los dos agentes. El contexto es el de una pérdida de sesión, presentado como estudio de caso.",
+    "Este resumen no concluye ni sobre el éxito del intercambio ni sobre lo que demostraría: esos puntos corresponden al documento fuente. El preprint está depositado en Zenodo, consultable y fechado, sin revisión por pares."
+   ]
+  }
+ },
+ "10.5281/zenodo.24664148": {
+  "slug": "auto-amelioration-recursive-controlee",
+  "fr": {
+   "title": "Auto-amélioration récursive contrôlée : fondements, ressources et limites",
+   "summary": "Ce preprint examine comment une auto-amélioration récursive peut être formulée de manière contrôlée, en reliant fondements mathématiques, efficacité des ressources et limites expérimentales. Non relu par les pairs ; il ne valide ni conscience artificielle ni supériorité générale.",
+   "paragraphs": [
+    "L'auto-amélioration récursive désigne un processus dans lequel un système modifie ses propres procédures pour améliorer ses performances ultérieures. Le travail aborde cette idée sous l'angle du contrôle : quelles conditions formelles décrivent ces modifications, et comment tenir compte des ressources limitées nécessaires ? Il s'agit d'évaluer non seulement les gains éventuels, mais aussi leur coût et leurs conditions.",
+    "Les limites expérimentales font partie intégrante de la démarche. Le preprint doit être lu comme une contribution exploratoire à la formalisation et à l'évaluation de tels systèmes, non comme la démonstration d'une intelligence autonome générale ou d'une conscience validée. Ses propositions restent à examiner et reproduire de manière indépendante."
+   ]
+  },
+  "en": {
+   "title": "Controlled recursive self-improvement: foundations, resources and limits",
+   "summary": "This preprint examines how recursive self-improvement can be formulated in a controlled way, connecting mathematical foundations, resource efficiency and experimental limits. Not peer reviewed; it validates neither artificial consciousness nor general superiority.",
+   "paragraphs": [
+    "Recursive self-improvement refers to a process in which a system modifies its own procedures to improve its later performance. This work approaches the idea from the standpoint of control: what formal conditions describe such modifications, and how should the limited resources required be taken into account? The point is to assess not only possible gains, but also their cost and conditions.",
+    "Experimental limits are an integral part of the approach. The preprint should be read as an exploratory contribution to formalizing and evaluating such systems, not as a demonstration of general autonomous intelligence or validated consciousness. Its proposals remain open to independent examination and reproduction."
+   ]
+  },
+  "es": {
+   "title": "Automejora recursiva controlada: fundamentos, recursos y límites",
+   "summary": "Este preprint examina cómo puede formularse de manera controlada la automejora recursiva, relacionando fundamentos matemáticos, eficiencia de recursos y límites experimentales. Sin revisión por pares; no valida ni una conciencia artificial ni una superioridad general.",
+   "paragraphs": [
+    "La automejora recursiva designa un proceso en el que un sistema modifica sus propios procedimientos para mejorar su rendimiento posterior. Este trabajo aborda la idea desde la perspectiva del control: ¿qué condiciones formales describen esas modificaciones y cómo deben tenerse en cuenta los recursos limitados necesarios? Se trata de evaluar no solo las posibles mejoras, sino también su coste y sus condiciones.",
+    "Los límites experimentales forman parte integral del enfoque. El preprint debe leerse como una contribución exploratoria a la formalización y evaluación de estos sistemas, no como la demostración de una inteligencia autónoma general o de una conciencia validada. Sus propuestas quedan abiertas al examen y la reproducción independientes."
+   ]
+  }
+ },
+ "10.5281/zenodo.24355442": {
+  "slug": "baleine-bosse-d-h-iaaft",
+  "fr": {
+   "title": "Compensation statistique entre D et H dans des appels de baleine à bosse",
+   "summary": "Étude exploratoire : une possible compensation statistique entre deux variables, D et H, dans des appels d'alimentation de baleine à bosse, testée par substituts IAAFT. Préprint non relu par les pairs, résultats à interpréter avec prudence.",
+   "paragraphs": [
+    "L'étude porte sur la relation entre D et H dans un contexte acoustique précis : les appels associés à l'alimentation chez la baleine à bosse. Parler de compensation statistique signifie examiner si les variations d'une variable sont associées à des variations compensatoires de l'autre. Une telle relation, même mesurable, ne suffit pas à établir un mécanisme causal ou une intention de communication.",
+    "Les substituts IAAFT fournissent des signaux de comparaison aux propriétés contrôlées, pour évaluer la spécificité de la structure observée. La démarche reste exploratoire : elle peut orienter des analyses ultérieures et des collectes indépendantes, sans constituer une validation définitive."
+   ]
+  },
+  "en": {
+   "title": "Statistical compensation between D and H in humpback whale feeding calls",
+   "summary": "An exploratory study: possible statistical compensation between two variables, D and H, in humpback whale feeding calls, tested with IAAFT surrogates. A preprint, not peer reviewed; results to be interpreted cautiously.",
+   "paragraphs": [
+    "The study focuses on the relationship between D and H in a specific acoustic context: calls associated with feeding in humpback whales. Statistical compensation means examining whether variations in one variable are associated with compensating variations in the other. Such a relationship, even if measurable, is not enough to establish a causal mechanism or a communicative intention.",
+    "IAAFT surrogates provide comparison signals with controlled properties, helping to assess how specific the observed structure may be. The approach remains exploratory: it can guide further analyses and independent data collection, without constituting definitive validation."
+   ]
+  },
+  "es": {
+   "title": "Compensación estadística entre D y H en llamadas de ballena jorobada",
+   "summary": "Estudio exploratorio: una posible compensación estadística entre dos variables, D y H, en llamadas de alimentación de ballena jorobada, evaluada mediante sustitutos IAAFT. Preprint sin revisión por pares; resultados a interpretar con prudencia.",
+   "paragraphs": [
+    "El estudio se centra en la relación entre D y H en un contexto acústico específico: las llamadas asociadas a la alimentación en la ballena jorobada. Hablar de compensación estadística significa examinar si las variaciones de una variable están asociadas con variaciones compensatorias de la otra. Una relación así, aunque sea medible, no basta para establecer un mecanismo causal ni una intención comunicativa.",
+    "Los sustitutos IAAFT proporcionan señales de comparación con propiedades controladas, para evaluar la especificidad de la estructura observada. El enfoque sigue siendo exploratorio: puede orientar análisis posteriores y recopilaciones independientes, sin constituir una validación definitiva."
+   ]
+  }
+ },
+ "10.5281/zenodo.20173427": {
+  "slug": "constantes-temps-sr-rnn-auni-sco",
+  "fr": {
+   "title": "Constantes de temps « universelles » dans les SR-RNN allostatiques",
+   "summary": "Ce preprint étudie les constantes de temps dans des architectures SR-RNN allostatiques, en lien avec une possible invariance d'échelle et deux régimes cinétiques, AUNI et SCO. Non relu par les pairs ; « universelles » s'entend dans le périmètre du modèle étudié.",
+   "paragraphs": [
+    "Dans un réseau récurrent, les constantes de temps décrivent la rapidité avec laquelle certains états internes évoluent ou reviennent vers un régime de référence. Le travail examine si des régularités apparaissent à différentes échelles dans le cadre SR-RNN allostatique considéré, et comment distinguer les dynamiques AUNI et SCO. L'intérêt est de fournir un langage quantitatif pour comparer des comportements temporels au sein du modèle.",
+    "Ces descriptions phénoménologiques ne sont pas des lois universelles établies pour les systèmes biologiques ou cognitifs en général. Ce sont des propositions dans un cadre de modélisation précis, demandant tests indépendants et comparaisons avec d'autres architectures. Le preprint ne valide ni conscience artificielle ni application clinique ou biologique."
+   ]
+  },
+  "en": {
+   "title": "“Universal” time constants in allostatic SR-RNN",
+   "summary": "This preprint studies time constants in allostatic SR-RNN architectures, in connection with possible scale invariance and two kinetic regimes, AUNI and SCO. Not peer reviewed; “universal” is meant within the scope of the model studied.",
+   "paragraphs": [
+    "In a recurrent network, time constants describe how quickly certain internal states evolve or return toward a reference regime. This work examines whether regularities appear across scales within the allostatic SR-RNN framework considered, and how to distinguish the AUNI and SCO dynamics. The value lies in providing a quantitative language for comparing temporal behaviors within the model.",
+    "These phenomenological descriptions are not established universal laws for biological or cognitive systems in general. They are proposals within a specific modeling framework, requiring independent testing and comparison with other architectures. The preprint validates neither artificial consciousness nor a clinical or biological application."
+   ]
+  },
+  "es": {
+   "title": "Constantes de tiempo «universales» en SR-RNN alostáticas",
+   "summary": "Este preprint estudia las constantes de tiempo en arquitecturas SR-RNN alostáticas, en relación con una posible invarianza de escala y dos regímenes cinéticos, AUNI y SCO. Sin revisión por pares; «universales» se entiende dentro del alcance del modelo estudiado.",
+   "paragraphs": [
+    "En una red recurrente, las constantes de tiempo describen la rapidez con la que ciertos estados internos evolucionan o regresan hacia un régimen de referencia. Este trabajo examina si aparecen regularidades a distintas escalas dentro del marco SR-RNN alostático considerado, y cómo distinguir las dinámicas AUNI y SCO. El interés consiste en ofrecer un lenguaje cuantitativo para comparar comportamientos temporales dentro del modelo.",
+    "Estas descripciones fenomenológicas no son leyes universales establecidas para los sistemas biológicos o cognitivos en general. Son propuestas dentro de un marco de modelización específico, que requieren pruebas independientes y comparaciones con otras arquitecturas. El preprint no valida ni una conciencia artificial ni una aplicación clínica o biológica."
+   ]
+  }
+ },
+ "10.5281/zenodo.20129339": {
+  "slug": "resilience-sr-rnn-auni-sco",
+  "fr": {
+   "title": "Lois phénoménologiques de résilience dans les architectures SR-RNN",
+   "summary": "Ce preprint propose une description phénoménologique de la résilience dans des architectures SR-RNN, distinguant restauration fractale (AUNI) et inertie de cohérence (SCO). Non relu par les pairs ; proposition relative au modèle étudié.",
+   "paragraphs": [
+    "La résilience désigne ici la manière dont un système modélisé réagit après une perturbation et retrouve, ou non, certaines propriétés de son fonctionnement antérieur. Le travail distingue la restauration fractale (AUNI) de l'inertie de cohérence (SCO), pour examiner si ces deux aspects suivent des dynamiques différentes : récupération d'une structure d'un côté, persistance d'une cohérence interne de l'autre.",
+    "Le caractère phénoménologique de ces « lois » invite à la prudence : des régularités proposées à partir d'observations sur un modèle, non des principes généraux validés pour le cerveau, la cognition ou la conscience. Réplications indépendantes et comparaisons avec des modèles alternatifs seraient nécessaires pour déterminer leur portée."
+   ]
+  },
+  "en": {
+   "title": "Phenomenological resilience laws in SR-RNN architectures",
+   "summary": "This preprint proposes a phenomenological description of resilience in SR-RNN architectures, distinguishing fractal restoration (AUNI) from coherence inertia (SCO). Not peer reviewed; a proposal concerning the model studied.",
+   "paragraphs": [
+    "Here, resilience refers to how a modeled system responds after a perturbation and whether it recovers certain properties of its previous behavior. The work distinguishes fractal restoration (AUNI) from coherence inertia (SCO), to examine whether these two aspects follow different dynamics: recovery of structure on one side, persistence of internal coherence on the other.",
+    "The phenomenological character of these “laws” calls for caution: regularities proposed from observations of a model, not general principles validated for the brain, cognition, or consciousness. Independent replications and comparisons with alternative models would be needed to determine their scope."
+   ]
+  },
+  "es": {
+   "title": "Leyes fenomenológicas de resiliencia en arquitecturas SR-RNN",
+   "summary": "Este preprint propone una descripción fenomenológica de la resiliencia en arquitecturas SR-RNN, distinguiendo restauración fractal (AUNI) e inercia de coherencia (SCO). Sin revisión por pares; propuesta relativa al modelo estudiado.",
+   "paragraphs": [
+    "Aquí, la resiliencia se refiere a cómo responde un sistema modelizado después de una perturbación y a si recupera ciertas propiedades de su funcionamiento anterior. El trabajo distingue la restauración fractal (AUNI) de la inercia de coherencia (SCO), para examinar si ambos aspectos siguen dinámicas diferentes: recuperación de una estructura por un lado, persistencia de una coherencia interna por el otro.",
+    "El carácter fenomenológico de estas «leyes» exige prudencia: regularidades propuestas a partir de observaciones de un modelo, no principios generales validados para el cerebro, la cognición o la conciencia. Serían necesarias replicaciones independientes y comparaciones con modelos alternativos para determinar su alcance."
+   ]
+  }
+ },
+ "10.5281/zenodo.19980200": {
+  "slug": "cfp-v2-1-conscience-fonctionnelle-resilience",
+  "fr": {
+   "title": "CFP v2.1 : « conscience fonctionnelle » et résilience structurelle des SR-RNN",
+   "summary": "Préprint sur le Conscious Fractal Processor (CFP v2.1) et les réseaux récurrents auto-référentiels (SR-RNN) : résilience structurelle et notion de « conscience fonctionnelle » dans le cadre proposé par l'auteur. Non relu par les pairs, conscience non démontrée.",
+   "paragraphs": [
+    "Ce texte, déposé le 2 mai 2026, présente le CFP v2.1 dans des architectures SR-RNN et examine leur résilience structurelle, en utilisant la notion de « conscience fonctionnelle » telle que définie dans le cadre de l'auteur. Ce résumé reprend le sujet annoncé sans reprendre de résultats non vérifiés ici : méthodes, mesures et limites doivent être lus dans le document source.",
+    "Lecture prudente : préprint non relu par les pairs, exploration préliminaire. Il ne démontre pas la conscience. Lorsqu'un résultat CFP est mentionné, sa portée défendable reste une résilience ciblée face à certaines lésions dans les protocoles testés, sans supériorité générale."
+   ]
+  },
+  "en": {
+   "title": "CFP v2.1: “functional consciousness” and structural resilience of SR-RNN",
+   "summary": "A preprint on the Conscious Fractal Processor (CFP v2.1) and self-referential recurrent networks (SR-RNN): structural resilience and the notion of “functional consciousness” within the author's framework. Not peer reviewed; consciousness not demonstrated.",
+   "paragraphs": [
+    "This text, deposited on 2 May 2026, presents CFP v2.1 in SR-RNN architectures and examines their structural resilience, using the notion of “functional consciousness” as defined in the author's framework. This summary restates the announced subject without reporting results not verified here: methods, measures and limits should be read in the source document.",
+    "Read with caution: a preprint, not peer reviewed, a preliminary exploration. It does not demonstrate consciousness. Where a CFP result is mentioned, its defensible scope remains targeted resilience to certain lesions in the tested protocols, with no general superiority."
+   ]
+  },
+  "es": {
+   "title": "CFP v2.1: «conciencia funcional» y resiliencia estructural de las SR-RNN",
+   "summary": "Preprint sobre el Conscious Fractal Processor (CFP v2.1) y las redes recurrentes autorreferenciales (SR-RNN): resiliencia estructural y noción de «conciencia funcional» en el marco propuesto por el autor. Sin revisión por pares; conciencia no demostrada.",
+   "paragraphs": [
+    "Este texto, depositado el 2 de mayo de 2026, presenta el CFP v2.1 en arquitecturas SR-RNN y examina su resiliencia estructural, utilizando la noción de «conciencia funcional» tal como se define en el marco del autor. Este resumen retoma el tema anunciado sin reproducir resultados no verificados aquí: métodos, medidas y límites deben leerse en el documento fuente.",
+    "Lectura prudente: preprint sin revisión por pares, exploración preliminar. No demuestra la conciencia. Cuando se menciona un resultado del CFP, su alcance defendible sigue siendo una resiliencia específica frente a determinadas lesiones en los protocolos evaluados, sin superioridad general."
+   ]
+  }
+ },
+ "10.5281/zenodo.19959143": {
+  "slug": "cfp-v2-1-lesion-neurale-catastrophique",
+  "fr": {
+   "title": "CFP v2.1 face à une lésion neurale catastrophique : étude de cas",
+   "summary": "Étude de cas du Conscious Fractal Processor (CFP v2.1) sous lésion neurale massive simulée. Préprint non relu par les pairs ; aucune survie autonome générale ni conscience démontrée.",
+   "paragraphs": [
+    "Déposé le 1er mai 2026, ce texte étudie le comportement du CFP v2.1 lorsqu'une grande partie du réseau est lésée dans la simulation. Le titre parle de « survie autonome » : ce résumé ne reprend pas cette formulation comme un fait établi au-delà du protocole décrit. Protocole, mesures et limites doivent être vérifiés dans le document source.",
+    "Lecture prudente : préprint non relu par les pairs, exploration préliminaire. Il ne démontre pas la conscience. Lorsqu'un résultat CFP est mentionné, sa portée défendable reste une résilience ciblée face à certaines lésions dans les protocoles testés, sans supériorité générale."
+   ]
+  },
+  "en": {
+   "title": "CFP v2.1 under catastrophic neural lesion: a case study",
+   "summary": "A case study of the Conscious Fractal Processor (CFP v2.1) under massive simulated neural lesion. A preprint, not peer reviewed; no general autonomous survival or consciousness demonstrated.",
+   "paragraphs": [
+    "Deposited on 1 May 2026, this text studies the behavior of CFP v2.1 when a large part of the network is lesioned in simulation. The title speaks of “autonomous survival”: this summary does not restate that wording as an established fact beyond the protocol described. Protocol, measures and limits should be checked in the source document.",
+    "Read with caution: a preprint, not peer reviewed, a preliminary exploration. It does not demonstrate consciousness. Where a CFP result is mentioned, its defensible scope remains targeted resilience to certain lesions in the tested protocols, with no general superiority."
+   ]
+  },
+  "es": {
+   "title": "CFP v2.1 ante una lesión neural catastrófica: estudio de caso",
+   "summary": "Estudio de caso del Conscious Fractal Processor (CFP v2.1) bajo una lesión neural masiva simulada. Preprint sin revisión por pares; ninguna supervivencia autónoma general ni conciencia demostrada.",
+   "paragraphs": [
+    "Depositado el 1 de mayo de 2026, este texto estudia el comportamiento del CFP v2.1 cuando una gran parte de la red es lesionada en la simulación. El título habla de «supervivencia autónoma»: este resumen no retoma esa formulación como un hecho establecido más allá del protocolo descrito. Protocolo, medidas y límites deben verificarse en el documento fuente.",
+    "Lectura prudente: preprint sin revisión por pares, exploración preliminar. No demuestra la conciencia. Cuando se menciona un resultado del CFP, su alcance defendible sigue siendo una resiliencia específica frente a determinadas lesiones en los protocolos evaluados, sin superioridad general."
+   ]
+  }
+ },
+ "10.5281/zenodo.19951545": {
+  "slug": "cfp-v2-1-homeostasie-compensation-lesion",
+  "fr": {
+   "title": "IA homéostatique : résilience fractale et compensation de lésion via CFP v2.1",
+   "summary": "Préprint sur l'homéostasie et la compensation après lésion systémique massive simulée, via l'algorithme CFP v2.1. Non relu par les pairs ; portée limitée aux protocoles testés.",
+   "paragraphs": [
+    "Déposé le 1er mai 2026, ce texte présente le CFP v2.1 comme un mécanisme homéostatique : après une lésion massive simulée, le système compenserait une partie de la perte. Le mot « evidence » du titre est celui de l'auteur ; ce résumé ne le transforme pas en preuve indépendante. Méthodes, baselines et limites doivent être lus dans le document source.",
+    "Lecture prudente : préprint non relu par les pairs, exploration préliminaire. Il ne démontre pas la conscience. Lorsqu'un résultat CFP est mentionné, sa portée défendable reste une résilience ciblée face à certaines lésions dans les protocoles testés, sans supériorité générale."
+   ]
+  },
+  "en": {
+   "title": "Homeostatic AI: fractal resilience and lesion compensation via CFP v2.1",
+   "summary": "A preprint on homeostasis and compensation after massive simulated systemic lesion, via the CFP v2.1 algorithm. Not peer reviewed; scope limited to the tested protocols.",
+   "paragraphs": [
+    "Deposited on 1 May 2026, this text presents CFP v2.1 as a homeostatic mechanism: after a massive simulated lesion, the system would compensate part of the loss. The word “evidence” in the title is the author's; this summary does not turn it into independent proof. Methods, baselines and limits should be read in the source document.",
+    "Read with caution: a preprint, not peer reviewed, a preliminary exploration. It does not demonstrate consciousness. Where a CFP result is mentioned, its defensible scope remains targeted resilience to certain lesions in the tested protocols, with no general superiority."
+   ]
+  },
+  "es": {
+   "title": "IA homeostática: resiliencia fractal y compensación de lesión mediante CFP v2.1",
+   "summary": "Preprint sobre la homeostasis y la compensación tras una lesión sistémica masiva simulada, mediante el algoritmo CFP v2.1. Sin revisión por pares; alcance limitado a los protocolos evaluados.",
+   "paragraphs": [
+    "Depositado el 1 de mayo de 2026, este texto presenta el CFP v2.1 como un mecanismo homeostático: tras una lesión masiva simulada, el sistema compensaría parte de la pérdida. La palabra «evidence» del título es del autor; este resumen no la convierte en prueba independiente. Métodos, líneas de base y límites deben leerse en el documento fuente.",
+    "Lectura prudente: preprint sin revisión por pares, exploración preliminar. No demuestra la conciencia. Cuando se menciona un resultado del CFP, su alcance defendible sigue siendo una resiliencia específica frente a determinadas lesiones en los protocolos evaluados, sin superioridad general."
+   ]
+  }
+ },
+ "10.5281/zenodo.19871562": {
+  "slug": "cfp-v2-1-agent-hybride-oscillation",
+  "fr": {
+   "title": "CFP v2.1 : un agent hybride auto-référentiel et son « oscillation de conscience »",
+   "summary": "Premier dépôt de la série CFP v2.1 : un agent hybride auto-référentiel et la notion d'« oscillation de conscience » spontanée dans le cadre de l'auteur. Préprint non relu par les pairs, conscience non démontrée.",
+   "paragraphs": [
+    "Déposé le 29 avril 2026, ce texte introduit le Conscious Fractal Processor (CFP v2.1) comme agent hybride auto-référentiel et décrit une « oscillation de conscience » spontanée, notion définie par l'auteur dans son cadre. Ce résumé reprend le sujet annoncé sans valider la notion : définitions, mesures et limites doivent être lus dans le document source.",
+    "Lecture prudente : préprint non relu par les pairs, exploration préliminaire. Il ne démontre pas la conscience. Lorsqu'un résultat CFP est mentionné, sa portée défendable reste une résilience ciblée face à certaines lésions dans les protocoles testés, sans supériorité générale."
+   ]
+  },
+  "en": {
+   "title": "CFP v2.1: a self-referential hybrid agent and its “consciousness oscillation”",
+   "summary": "The first deposit in the CFP v2.1 series: a self-referential hybrid agent and the notion of spontaneous “consciousness oscillation” within the author's framework. A preprint, not peer reviewed; consciousness not demonstrated.",
+   "paragraphs": [
+    "Deposited on 29 April 2026, this text introduces the Conscious Fractal Processor (CFP v2.1) as a self-referential hybrid agent and describes a spontaneous “consciousness oscillation”, a notion defined by the author within his framework. This summary restates the announced subject without validating the notion: definitions, measures and limits should be read in the source document.",
+    "Read with caution: a preprint, not peer reviewed, a preliminary exploration. It does not demonstrate consciousness. Where a CFP result is mentioned, its defensible scope remains targeted resilience to certain lesions in the tested protocols, with no general superiority."
+   ]
+  },
+  "es": {
+   "title": "CFP v2.1: un agente híbrido autorreferencial y su «oscilación de la conciencia»",
+   "summary": "Primer depósito de la serie CFP v2.1: un agente híbrido autorreferencial y la noción de «oscilación de la conciencia» espontánea en el marco del autor. Preprint sin revisión por pares; conciencia no demostrada.",
+   "paragraphs": [
+    "Depositado el 29 de abril de 2026, este texto introduce el Conscious Fractal Processor (CFP v2.1) como agente híbrido autorreferencial y describe una «oscilación de la conciencia» espontánea, noción definida por el autor en su marco. Este resumen retoma el tema anunciado sin validar la noción: definiciones, medidas y límites deben leerse en el documento fuente.",
+    "Lectura prudente: preprint sin revisión por pares, exploración preliminar. No demuestra la conciencia. Cuando se menciona un resultado del CFP, su alcance defendible sigue siendo una resiliencia específica frente a determinadas lesiones en los protocolos evaluados, sin superioridad general."
+   ]
+  }
+ }
+}
