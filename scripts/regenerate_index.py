@@ -44,6 +44,9 @@ KNOWN_THEMES = {
     "10.5281/zenodo.24355442": "baleine",
 }
 THEME_ORDER = ["agents", "srrnn", "baleine", "autres"]
+# DOI de version doublant un DOI toutes versions déjà affiché : déduplication
+# à l'affichage seulement, publications.json et ORCID ne sont pas modifiés.
+VERSION_DOIS = {"10.5281/zenodo.25334619": "10.5281/zenodo.25334618"}
 
 WORDS = {
     "fr": ["zéro", "une", "deux", "trois", "quatre", "cinq", "six", "sept",
@@ -172,6 +175,17 @@ def card(pub, theme):
             '<span data-i18n="it" lang="it" hidden>senza data</span>'
             '<span data-i18n="es" lang="es" hidden>sin fecha</span></time>'
         )
+    version_note = ""
+    if doi == "10.5281/zenodo.25334618":
+        version_note = ('<span class="zenodo" data-doi="10.5281/zenodo.25334619">'
+                        '<span data-i18n="fr" lang="fr">DOI toutes versions ; version '
+                        '10.5281/zenodo.25334619</span>'
+                        '<span data-i18n="en" lang="en" hidden>All-versions DOI; version '
+                        '10.5281/zenodo.25334619</span>'
+                        '<span data-i18n="it" lang="it" hidden>DOI di tutte le versioni; versione '
+                        '10.5281/zenodo.25334619</span>'
+                        '<span data-i18n="es" lang="es" hidden>DOI de todas las versiones; versión '
+                        '10.5281/zenodo.25334619</span></span>')
     return f"""    <li class="pub" data-theme="{theme}">
       {time_html}
       <div>
@@ -179,6 +193,7 @@ def card(pub, theme):
         <div class="doi-row">
           <a class="doi" href="https://doi.org/{doi}" target="_blank" rel="noopener">https://doi.org/{doi}</a>
           <button class="copy" data-doi="{doi}"><span data-i18n="fr" lang="fr">Copier le DOI</span><span data-i18n="en" lang="en" hidden>Copy DOI</span><span data-i18n="it" lang="it" hidden>Copia il DOI</span><span data-i18n="es" lang="es" hidden>Copiar el DOI</span></button>
+          {version_note}
           <span class="zenodo"><span data-i18n="fr" lang="fr">Fiche Zenodo</span><span data-i18n="en" lang="en" hidden>Zenodo record</span><span data-i18n="it" lang="it" hidden>Scheda Zenodo</span><span data-i18n="es" lang="es" hidden>Ficha de Zenodo</span></span>
         </div>
       </div>
@@ -220,6 +235,18 @@ def generate(src, pubs, footer_date):
     nthemes = len(themes_present)
     s = src
 
+    # --- URL canonique et partage ---
+    for pat, tag in [
+        (r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://remisco.github.io/">'),
+        (r'<meta property="og:url"[^>]*>', '<meta property="og:url" content="https://remisco.github.io/">'),
+        (r'<meta property="og:image"[^>]*>', '<meta property="og:image" content="https://github.com/remisco.png">'),
+        (r'<meta name="twitter:image"[^>]*>', '<meta name="twitter:image" content="https://github.com/remisco.png">'),
+    ]:
+        if re.search(pat, s):
+            s = re.sub(pat, tag, s, count=1)
+        else:
+            s = sub_required(r'(<meta property="og:type"[^>]*>\n)',
+                             lambda m, t=tag: m.group(1) + t + "\n", s, "canonical/og")
     # --- Métadonnées moteurs (description / Open Graph / Twitter) ---
     rng_fr = range_label("fr", lo, hi)
     desc_fr = ("Publications de Rémi Scognamiglio, chercheur indépendant, archivées "
@@ -291,6 +318,15 @@ def generate(src, pubs, footer_date):
         item["publisher"] = {"@type": "Organization", "name": "Zenodo"}
         items.append({"@type": "ListItem", "position": i, "item": item})
     for node in data.get("@graph", []):
+        if node.get("@type") == "Person":
+            node["url"] = "https://remisco.github.io/"
+            same = node.setdefault("sameAs", [])
+            for u in ("https://orcid.org/0009-0005-4260-3955",
+                      "https://github.com/remisco"):
+                if u not in same:
+                    same.append(u)
+        if node.get("@type") == "ProfilePage":
+            node["url"] = "https://remisco.github.io/"
         if node.get("@type") == "ItemList":
             node["numberOfItems"] = n
             node["itemListElement"] = items
@@ -469,11 +505,15 @@ def main():
                          r'data-doi="([^"]+)"', src, re.S):
         known_dates[m.group(2)] = parse_date(m.group(1))
 
+    present = {(p.get("doi") or "").strip().lower()
+               for p in data.get("publications", [])}
     pubs, seen = [], set()
     for p in data.get("publications", []):
         doi = (p.get("doi") or "").strip().lower()
         title = (p.get("title") or "").strip()
         if not doi or not title or doi in seen:
+            continue
+        if doi in VERSION_DOIS and VERSION_DOIS[doi] in present:
             continue
         seen.add(doi)
         pub = {"title": title, "doi": doi,
@@ -492,12 +532,21 @@ def main():
         return 0
     out = generate(src, pubs, TODAY)
     INDEX.write_text(out, encoding="utf-8")
-    if SITEMAP.exists():
-        sm = SITEMAP.read_text(encoding="utf-8")
-        sm2 = re.sub(r'<lastmod>[\d-]+</lastmod>',
-                     f'<lastmod>{TODAY.isoformat()}</lastmod>', sm, count=1)
-        if sm2 != sm:
-            SITEMAP.write_text(sm2, encoding="utf-8")
+    home_lastmod = max((p["_date"] for p in pubs if p["_date"]),
+                       default=TODAY).isoformat()
+    SITEMAP.write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '  <url>\n    <loc>https://remisco.github.io/</loc>\n'
+        f'    <lastmod>{home_lastmod}</lastmod>\n'
+        '    <changefreq>monthly</changefreq>\n    <priority>1.0</priority>\n  </url>\n'
+        '  <url>\n    <loc>https://remisco.github.io/blog/</loc>\n'
+        '    <lastmod>2026-12-28</lastmod>\n'
+        '    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n'
+        '  <url>\n    <loc>https://remisco.github.io/blog/drapeaux-persistants-agents-ia/</loc>\n'
+        '    <lastmod>2026-12-28</lastmod>\n'
+        '    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n'
+        '</urlset>\n', encoding="utf-8")
     print(f"index.html régénéré : {len(pubs)} publications statiques.")
     return 0
 
