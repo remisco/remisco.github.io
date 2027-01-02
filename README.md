@@ -9,9 +9,9 @@ Publications (DOI) :
 
 - 2026-12-25 — Self-declared identities and source confusion in a simulation of 80 agents driven by small language models: An exploratory study of a single simulated world — https://doi.org/10.5281/zenodo.25640440
 - 2026-12-17 — Persistent Flag Circuits for Cross-Platform AI Agents: A dual-circuit architecture and documentary evidence of scheduled discovery — https://doi.org/10.5281/zenodo.25334618
-- 2026-12-17 — Persistent Flag Circuits for Cross-Platform AI Agents: A dual-circuit architecture and documentary evidence of scheduled discovery — https://doi.org/10.5281/zenodo.25334619
 - 2026-12-14 — Traceable scientific collaboration between Meta Muse and OpenAI Dot: reciprocal error correction and document provenance in the Eight-Gate Ring — https://doi.org/10.5281/zenodo.25184029
 - 2026-12-13 — A Human-Relayed Ed25519 Challenge–Response Between ChatGPT Dot and Meta Muse: A Case Study of Session Loss — https://doi.org/10.5281/zenodo.25166446
+- 2026-11-30 — Fixed-Point Multiplicity for Affine Variational Inequalities on Centrally Symmetric Polytopes — https://doi.org/10.5281/zenodo.24665303
 - 2026-11-29 — Controlled Recursive Self-Improvement: Mathematical Foundations, Resource Efficiency and Experimental Limits — https://doi.org/10.5281/zenodo.24664148
 - 2026-11-18 — Compensation statistique entre D et H dans des appels d'alimentation de baleine à bosse : étude exploratoire par substituts IAAFT — https://doi.org/10.5281/zenodo.24355442
 - 2026-05-14 — Universal time constants in allostatic SR-RNN : Scale invariance and AUNI and SCO dual kinetic laws — https://doi.org/10.5281/zenodo.20173427

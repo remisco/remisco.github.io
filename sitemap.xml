@@ -141,6 +141,33 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/fixed-point-multiplicity-for-affine-variational-inequalities-on-665303/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://remisco.github.io/blog/auto-amelioration-recursive-controlee/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/auto-amelioration-recursive-controlee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/auto-amelioration-recursive-controlee/"/>
@@ -434,6 +461,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/tags/provenance-tracabilite/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/tags/provenance-tracabilite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/tags/provenance-tracabilite/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/tags/preprint/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/tags/preprint/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/en/tags/preprint/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/tags/preprint/"/>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://remisco.github.io/blog/es/tags/preprint/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://remisco.github.io/blog/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://remisco.github.io/blog/en/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://remisco.github.io/blog/es/tags/preprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://remisco.github.io/blog/tags/preprint/"/>
     <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
   </url>
